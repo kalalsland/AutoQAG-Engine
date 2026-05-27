@@ -1,0 +1,6 @@
+# Core dependencies
+openai>=1.0.0
+pymupdf>=1.23.0       # PDF text extraction (imported as fitz)
+
+# Optional
+openpyxl>=3.1.0       # Excel export (export_to_excel.py)

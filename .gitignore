@@ -1,0 +1,69 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# ── Source data (never publish) ──────────────────────────────────────────────
+# Expert PDFs – add your own files here, they are not redistributed
+extern_data/*.pdf
+extern_data/*.PDF
+
+# Internal knowledge-base database
+intern_data/kb.db
+intern_data/**/*.db
+
+# ── Generated outputs ────────────────────────────────────────────────────────
+# Keep the two sample questions (L3/L4) but exclude everything else in output/
+output/L1_*/
+output/L2_*/
+# Keep only one sample per L3 / L4 level (defined by not matching the pattern below)
+# All L3 questions except the first sample
+output/L3_*/*-H3-038.json
+output/L3_*/*-H3-039.json
+output/L3_*/*-H3-040.json
+# All L4 questions except the first sample
+output/L4_*/*-H4-042.json
+output/L4_*/*-H4-043.json
+output/L4_*/*-H4-044.json
+
+# Reports directory (generated at runtime)
+output/reports/
+
+# Manifest is generated at runtime
+output/generation_manifest.json
+
+# ── Backups ───────────────────────────────────────────────────────────────────
+regeneration_backups/
+
+# ── Comparison artefacts ─────────────────────────────────────────────────────
+question_set_comparison_metrics.csv
+
+# ── Secrets / credentials ────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+secrets.json
+credentials.json
+
+# ── OS / editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Excel output ─────────────────────────────────────────────────────────────
+*.xlsx
+pipline/出题方案.md

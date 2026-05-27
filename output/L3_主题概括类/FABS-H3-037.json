@@ -1,0 +1,374 @@
+{
+  "id": "FABS-H3-037",
+  "task_type": "kgqa_question_generation",
+  "domain": "FABS",
+  "domain_name": "工艺制备",
+  "difficulty_level": "L3",
+  "difficulty_name": "L3-主题概括类",
+  "difficulty": "hard",
+  "intent": "mechanism",
+  "hop_count": 3,
+  "question_type": "synthesis",
+  "question": "请综合分析：（1）双层3D打印超材料吸收-透射一体化结构（Schwarz-P吸收层 + FSS反射滤波层）实现宽带吸收与透射共存的核心机制；（2）柔性喷墨打印超材料吸波体通过谐振结构参数调控实现高吸收率的设计原理；（3）两类超材料吸波器件在结构设计策略与功能实现路径上的异同，并指出各自的关键技术要素。",
+  "recommended_papers": [
+    "Flexible inkjet-printed metamaterial absorber for coating a cylindrical object",
+    "Advanced Functional Materials"
+  ],
+  "expected_path_nodes": [
+    "吸收-透射矛盾的物理根源与双层结构解耦策略",
+    "柔性吸波体谐振参数调控与高吸收率实现机制",
+    "双层rasorber宽带性能指标与厚度优化机制",
+    "两类超材料设计策略异同与关键技术要素综合"
+  ],
+  "path_node_evidence": [
+    {
+      "node": "吸收-透射矛盾的物理根源与双层结构解耦策略",
+      "evidence_ids": [
+        "EV-012",
+        "EV-003"
+      ]
+    },
+    {
+      "node": "柔性吸波体谐振参数调控与高吸收率实现机制",
+      "evidence_ids": [
+        "EV-002",
+        "EV-010"
+      ]
+    },
+    {
+      "node": "双层rasorber宽带性能指标与厚度优化机制",
+      "evidence_ids": [
+        "EV-004",
+        "EV-001"
+      ]
+    },
+    {
+      "node": "两类超材料设计策略异同与关键技术要素综合",
+      "evidence_ids": [
+        "EV-006",
+        "EV-007",
+        "EV-002",
+        "EV-010"
+      ]
+    }
+  ],
+  "evidence_schema": [
+    {
+      "evidence_id": "EV-012",
+      "entity": "吸收-透射一体化超材料",
+      "attribute": "核心矛盾/设计挑战",
+      "value_or_finding": "吸收所需的高损耗与透射所需的近零损耗之间存在固有矛盾，是实现电磁波吸收与透射集成的根本障碍",
+      "role": "problem"
+    },
+    {
+      "evidence_id": "EV-003",
+      "entity": "双层3D打印超材料",
+      "attribute": "结构组成与解决方案",
+      "value_or_finding": "由顶层Schwarz-P结构介质吸收层和底层FSS反射滤波层构成双层结构，通过空间分层将高损耗吸收功能与低损耗透射功能解耦",
+      "role": "method"
+    },
+    {
+      "evidence_id": "EV-004",
+      "entity": "双层3D打印超材料",
+      "attribute": "厚度优化机制",
+      "value_or_finding": "底层FSS作为反射滤波器，使超材料厚度减少一半而不损失吸收性能，总厚度仅6 mm",
+      "role": "mechanism"
+    },
+    {
+      "evidence_id": "EV-001",
+      "entity": "双层3D打印超材料（rasorber）",
+      "attribute": "频带性能指标",
+      "value_or_finding": "透射带宽3.5 GHz（3.5–7 GHz），吸收带宽6 GHz（12–18 GHz），总厚度仅6 mm，在带宽和厚度两项指标上均优于现有频率选择性rasorber",
+      "role": "result"
+    },
+    {
+      "evidence_id": "EV-006",
+      "entity": "双层3D打印超材料（rasorber）",
+      "attribute": "应用潜力",
+      "value_or_finding": "在低可观测雷达罩和现代通信系统中具有强大应用潜力",
+      "role": "result"
+    },
+    {
+      "evidence_id": "EV-007",
+      "entity": "双层3D打印超材料",
+      "attribute": "关键技术关键词",
+      "value_or_finding": "3D打印、吸收-透射集成、频率选择表面、阻抗匹配、超材料",
+      "role": "method"
+    },
+    {
+      "evidence_id": "EV-002",
+      "entity": "柔性喷墨打印超材料吸波体",
+      "attribute": "设计方法与仿真流程",
+      "value_or_finding": "以角度不敏感环形谐振器为基础，增加四条最外侧臂以在固定单元尺寸下降低谐振频率；采用HFSS全波电磁仿真，材料参数为PET（ε_r=2.66）和银墨（σ=1.96×10⁷ S/m）",
+      "role": "method"
+    },
+    {
+      "evidence_id": "EV-010",
+      "entity": "柔性喷墨打印超材料吸波体",
+      "attribute": "参数灵敏度与吸收机制",
+      "value_or_finding": "参数a从3.7 mm增至4.7 mm时谐振频率从~11.0 GHz降至~9.21 GHz（Δf≈−1.8 GHz，−16%偏移），体现强感性调谐；三层PET基板提供足够损耗耗散，实现>99%吸收率",
+      "role": "mechanism"
+    }
+  ],
+  "reasoning_chain": [
+    {
+      "step": 1,
+      "operation": "extract",
+      "input_evidence_ids": [
+        "EV-012",
+        "EV-003"
+      ],
+      "conclusion": "吸收-透射一体化面临的根本矛盾是高损耗（吸收）与近零损耗（透射）的物理对立。双层3D打印超材料通过将Schwarz-P介质吸收层（高损耗）与FSS反射滤波层（低损耗带通）在空间上分层叠置，实现功能解耦，从结构层面化解这一矛盾。"
+    },
+    {
+      "step": 2,
+      "operation": "extract",
+      "input_evidence_ids": [
+        "EV-002",
+        "EV-010"
+      ],
+      "conclusion": "柔性喷墨打印超材料吸波体的高吸收率源于谐振结构的精确参数调控：在环形谐振器基础上增加四条外臂以感性方式降低谐振频率；参数a每增加1 mm谐振频率下移约1.8 GHz，三层PET基板通过磁谐振损耗耗散实现>99%吸收率。其机制本质是单一频段的强谐振吸收，不涉及透射功能。"
+    },
+    {
+      "step": 3,
+      "operation": "compare",
+      "input_evidence_ids": [
+        "EV-004",
+        "EV-001",
+        "EV-010"
+      ],
+      "conclusion": "两类器件的对比：双层rasorber利用FSS反射使厚度减半至6 mm，同时实现3.5 GHz透射带宽（3.5–7 GHz）和6 GHz吸收带宽（12–18 GHz），属于多功能宽带设计；柔性吸波体通过单一谐振参数（臂长a）精确调控单频段吸收（>99%），属于窄带高效吸收设计。前者关键技术在于阻抗匹配与空间功能分层，后者关键技术在于谐振频率的感性调谐与基板损耗控制。"
+    },
+    {
+      "step": 4,
+      "operation": "infer",
+      "input_evidence_ids": [
+        "EV-006",
+        "EV-007",
+        "EV-002"
+      ],
+      "conclusion": "综合来看：双层3D打印超材料通过结构分层与阻抗匹配实现吸收-透射集成，适用于低可观测雷达罩和通信系统；柔性喷墨打印超材料通过谐振结构参数化设计实现高效单频吸收，适用于曲面共形涂覆场景。两者在设计哲学上分别代表'功能集成-空间解耦'和'谐振精调-单功能极致'两条技术路线。"
+    }
+  ],
+  "expected_key_relations": [
+    "MECHANISM_EXPLAINS",
+    "FIELD_RELATED",
+    "DESIGN_CONTRAST",
+    "FUNCTION_DECOMPOSITION"
+  ],
+  "gold_evidence": [
+    {
+      "evidence_id": "EV-012",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "contradiction between the high loss required for absorption and the near-zero loss essential for transmission. limitation, we designed a bilayered 3D-printed metamaterial consisting of a top Schwarz-P-structured dielectric absorber and a",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-003",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "limitation, we designed a bilayered 3D-printed metamaterial consisting of a top Schwarz-P-structured dielectric absorber and a bottom frequency-selective surface (FSS) acting as a reflective filter.",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-004",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "the metamaterial thickness to be reduced by half without compromising absorption performance. total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-001",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz (12–18 GHz), outperforming existing frequency-selective rasorber in both bandwidth and thickness.",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-006",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "(12–18 GHz), outperforming existing frequency-selective rasorber in both bandwidth and thickness. strong potential for applications in low-observable radomes and modern communication systems.",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-007",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "Correspondence: Jie Kong (kongjie@nwpu.edu.cn) Keywords: 3D printing | absorption-transmission integration | frequency-selective surface | impedance matching | metamaterial",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-002",
+      "source_uid": "7cc4f2fdaba6ba05",
+      "source_kind": "internal_kb",
+      "source": "Flexible inkjet-printed metamaterial absorber for coating a cylindrical object",
+      "source_file": "",
+      "text": "[设计方法] Design workflow: (1) Conceptual design—adapt angular-insensitive ring resonator [16] by adding four outermost arms to lower resonant frequency at fixed unit-cell size. (2) Parametric simulation—use HFSS full-wave electromagnetic solver with unit-cell geometry parameters (a, b, τ, d, e, f, g) and PET/copper/silver material properties (ε_r=2.66, σ_silver=1.96×10⁷ S/m).",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-010",
+      "source_uid": "7cc4f2fdaba6ba05",
+      "source_kind": "internal_kb",
+      "source": "Flexible inkjet-printed metamaterial absorber for coating a cylindrical object",
+      "source_file": "",
+      "text": "[参数影响] Parametric sensitivities extracted from simulation and measurement data: (1) Parameter a controls resonant frequency: when a increased from 3.7 mm to 4.7 mm, resonant frequency decreased from ~11.0 GHz to ~9.21 GHz (Δf≈−1.8 GHz, −16% shift), demonstrating strong inductive tuning. (2) Substrate thickness (via three PET sheets) affects magnetic resonance strength: three sheets provide sufficient loss dissipation for >99% absorption;",
+      "chunk_type": "evidence_card"
+    }
+  ],
+  "ground_truth": {
+    "answer": "【第一跳：吸收-透射一体化的核心矛盾与双层结构解耦机制（EV-012, EV-003, EV-004）】\n\n实现电磁波吸收与透射集成的根本挑战在于：吸收功能要求材料具有高损耗特性，而透射功能要求材料近零损耗，二者在物理上相互对立（EV-012）。双层3D打印超材料通过空间分层策略化解这一矛盾：顶层采用Schwarz-P拓扑结构的介质吸收层，负责在高频段（12–18 GHz）耗散电磁能量；底层采用频率选择表面（FSS）作为反射滤波器，在低频段（3.5–7 GHz）实现带通透射（EV-003）。FSS反射层的引入不仅实现了功能分离，还使超材料整体厚度减少一半，最终总厚度仅为6 mm（EV-004）。阻抗匹配是连接两层功能的关键技术手段（EV-007）。\n\n【第二跳：柔性喷墨打印超材料吸波体的谐振调控与高吸收率机制（EV-002, EV-010）】\n\n柔性喷墨打印超材料吸波体采用完全不同的设计路线：以角度不敏感环形谐振器为基础单元，通过增加四条最外侧臂，在保持单元尺寸不变的前提下以感性方式降低谐振频率（EV-002）。参数化仿真揭示了精确的调谐规律：臂长参数a从3.7 mm增至4.7 mm时，谐振频率从约11.0 GHz降至约9.21 GHz，频移约−1.8 GHz（−16%），体现出强感性调谐能力。三层PET基板（ε_r=2.66）提供足够的磁谐振损耗耗散，配合银墨导体层（σ=1.96×10⁷ S/m），实现>99%的单频段吸收率（EV-010）。该器件的功能定位为单一高效吸收，不涉及透射通道设计。\n\n【第三跳：两类超材料设计策略的异同与关键技术要素综合（EV-001, EV-006, EV-007, EV-002, EV-010）】\n\n性能对比：双层3D打印rasorber实现透射带宽3.5 GHz（3.5–7 GHz）与吸收带宽6 GHz（12–18 GHz）的同时共存，总厚度6 mm，在带宽和厚度两项指标上均优于现有频率选择性rasorber（EV-001），适用于低可观测雷达罩和现代通信系统（EV-006）；柔性吸波体实现>99%单频段吸收，适用于曲面共形涂覆场景（EV-002, EV-010）。\n\n设计策略异同总结：\n- 相同点：两者均以超材料谐振单元为核心，均依赖精确的参数化仿真（HFSS等全波工具）进行优化，均通过结构几何参数调控电磁响应。\n- 不同点：①功能目标不同——双层rasorber追求吸收与透射的集成共存，柔性吸波体追求单频段极致吸收；②解耦策略不同——rasorber通过空间分层（双层结构）将高损耗与低损耗功能物理隔离，柔性吸波体无需解耦，仅优化单一谐振损耗；③关键技术要素不同——rasorber的关键在于FSS反射滤波层设计与层间阻抗匹配（EV-007），柔性吸波体的关键在于谐振臂长的感性调谐与基板层数控制的损耗量（EV-010）；④制造工艺不同——前者采用3D打印实现复杂Schwarz-P拓扑，后者采用喷墨打印实现柔性共形结构。\n\n两者分别代表电磁超材料器件设计的两条典型技术路线：'多功能集成-空间解耦'（rasorber）与'单功能谐振精调'（吸波体），为不同应用场景提供互补的解决方案。",
+    "key_points": [
+      "吸收所需高损耗与透射所需近零损耗之间存在固有物理矛盾",
+      "双层3D打印超材料通过Schwarz-P吸收层（顶层）与FSS反射滤波层（底层）空间分层实现功能解耦",
+      "FSS反射层使超材料厚度减少一半，总厚度仅6 mm",
+      "双层rasorber实现透射带宽3.5 GHz（3.5–7 GHz）和吸收带宽6 GHz（12–18 GHz）",
+      "柔性吸波体通过增加四条外臂对环形谐振器进行感性调谐，降低谐振频率",
+      "臂长参数a增加1 mm导致谐振频率下移约1.8 GHz（−16%），体现强感性调谐",
+      "三层PET基板提供足够磁谐振损耗耗散，实现>99%吸收率",
+      "双层rasorber关键技术要素为FSS设计与层间阻抗匹配",
+      "柔性吸波体关键技术要素为谐振臂长调谐与基板损耗控制",
+      "两类器件分别代表'多功能集成-空间解耦'和'单功能谐振精调'两条技术路线"
+    ],
+    "acceptable_variants": []
+  },
+  "annotation_meta": {
+    "generated_by": "QAG/pipline/auto_generate_v3.py",
+    "model": "claude-sonnet-4-6",
+    "timestamp": "2026-05-27T19:49:14",
+    "source": "mixed",
+    "source_mode": "mixed_kb_pdf",
+    "source_paper_uids": [
+      "7cc4f2fdaba6ba05",
+      "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf"
+    ],
+    "source_file_names": [
+      "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf"
+    ],
+    "evidence_cards": [
+      {
+        "evidence_id": "EV-001",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz (12–18 GHz), outperforming existing frequency-selective rasorber in both bandwidth and thickness.",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-002",
+        "source_uid": "7cc4f2fdaba6ba05",
+        "source_kind": "internal_kb",
+        "source": "Flexible inkjet-printed metamaterial absorber for coating a cylindrical object",
+        "source_file": "",
+        "text": "[设计方法] Design workflow: (1) Conceptual design—adapt angular-insensitive ring resonator [16] by adding four outermost arms to lower resonant frequency at fixed unit-cell size. (2) Parametric simulation—use HFSS full-wave electromagnetic solver with unit-cell geometry parameters (a, b, τ, d, e, f, g) and PET/copper/silver material properties (ε_r=2.66, σ_silver=1.96×10⁷ S/m).",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-003",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "limitation, we designed a bilayered 3D-printed metamaterial consisting of a top Schwarz-P-structured dielectric absorber and a bottom frequency-selective surface (FSS) acting as a reflective filter.",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-004",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "the metamaterial thickness to be reduced by half without compromising absorption performance. total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-005",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-006",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "(12–18 GHz), outperforming existing frequency-selective rasorber in both bandwidth and thickness. strong potential for applications in low-observable radomes and modern communication systems.",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-007",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "Correspondence: Jie Kong (kongjie@nwpu.edu.cn) Keywords: 3D printing | absorption-transmission integration | frequency-selective surface | impedance matching | metamaterial",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-008",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "Keywords: 3D printing | absorption-transmission integration | frequency-selective surface | impedance matching | metamaterial",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-009",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "Keywords: 3D printing | absorption-transmission integration | frequency-selective surface | impedance matching | metamaterial Achieving integrated absorption and transmission of electromagnetic waves (EMW) remains challenging due to the inherent",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-010",
+        "source_uid": "7cc4f2fdaba6ba05",
+        "source_kind": "internal_kb",
+        "source": "Flexible inkjet-printed metamaterial absorber for coating a cylindrical object",
+        "source_file": "",
+        "text": "[参数影响] Parametric sensitivities extracted from simulation and measurement data: (1) Parameter a controls resonant frequency: when a increased from 3.7 mm to 4.7 mm, resonant frequency decreased from ~11.0 GHz to ~9.21 GHz (Δf≈−1.8 GHz, −16% shift), demonstrating strong inductive tuning. (2) Substrate thickness (via three PET sheets) affects magnetic resonance strength: three sheets provide sufficient loss dissipation for >99% absorption;",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-011",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "(12–18 GHz), outperforming existing frequency-selective rasorber in both bandwidth and thickness.",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-012",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "contradiction between the high loss required for absorption and the near-zero loss essential for transmission. limitation, we designed a bilayered 3D-printed metamaterial consisting of a top Schwarz-P-structured dielectric absorber and a",
+        "chunk_type": "evidence_card"
+      }
+    ],
+    "annotation_notes": "Generated by standalone QAG pipeline with evidence-card grounding."
+  }
+}

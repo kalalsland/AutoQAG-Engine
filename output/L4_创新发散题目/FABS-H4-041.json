@@ -1,0 +1,241 @@
+{
+  "id": "FABS-H4-041",
+  "task_type": "kgqa_question_generation",
+  "domain": "FABS",
+  "domain_name": "工艺制备",
+  "difficulty_level": "L4",
+  "difficulty_name": "L4-创新发散题目",
+  "difficulty": "expert",
+  "intent": "mechanism",
+  "hop_count": 4,
+  "question_type": "creative",
+  "question": "请基于3D打印双层超材料吸波-透波一体化结构的工作机制，提出一种在总厚度不超过6 mm的约束下实现低可观测天线罩的设计方案，并分析其潜在风险与局限性。方案需明确：(1)双层结构各层的功能分工；(2)阻抗匹配如何协同实现3.5–7 GHz透波与12–18 GHz吸波的频率选择；(3)Schwarz-P结构吸波层厚度减半的机制；(4)该方案在实际工程应用中的主要风险。",
+  "recommended_papers": [
+    "Advanced Functional Materials"
+  ],
+  "expected_path_nodes": [
+    "双层结构功能分工：顶层Schwarz-P介质吸波体负责12–18 GHz吸波，底层FSS作为反射滤波器实现3.5–7 GHz透波",
+    "频率选择机制：底层FSS充当反射滤波器，将低频段（3.5–7 GHz）透射、高频段（12–18 GHz）反射回顶层吸波体，通过阻抗匹配实现宽带吸收与透射的频谱分离",
+    "厚度减半机制：FSS的反射作用使电磁波在吸波层中形成二次传播路径，等效增加吸波层电气厚度，从而在物理厚度减半的条件下维持吸波性能，总厚度仅6 mm",
+    "性能指标与应用场景：透波带宽3.5 GHz（3.5–7 GHz）、吸波带宽6 GHz（12–18 GHz），优于现有频率选择吸波体，适用于低可观测天线罩与现代通信系统",
+    "工程风险分析：3D打印工艺精度对Schwarz-P周期结构的几何误差敏感、斜入射性能稳定性、宽温度范围下介质材料电磁参数漂移、大面积制造一致性"
+  ],
+  "path_node_evidence": [
+    {
+      "node": "双层结构功能分工：顶层Schwarz-P介质吸波体负责12–18 GHz吸波，底层FSS作为反射滤波器实现3.5–7 GHz透波",
+      "evidence_ids": [
+        "EV-002"
+      ]
+    },
+    {
+      "node": "频率选择机制：底层FSS充当反射滤波器，将低频段（3.5–7 GHz）透射、高频段（12–18 GHz）反射回顶层吸波体，通过阻抗匹配实现宽带吸收与透射的频谱分离",
+      "evidence_ids": [
+        "EV-006",
+        "EV-007",
+        "EV-008"
+      ]
+    },
+    {
+      "node": "厚度减半机制：FSS的反射作用使电磁波在吸波层中形成二次传播路径，等效增加吸波层电气厚度，从而在物理厚度减半的条件下维持吸波性能，总厚度仅6 mm",
+      "evidence_ids": [
+        "EV-003",
+        "EV-004"
+      ]
+    },
+    {
+      "node": "性能指标与应用场景：透波带宽3.5 GHz（3.5–7 GHz）、吸波带宽6 GHz（12–18 GHz），优于现有频率选择吸波体，适用于低可观测天线罩与现代通信系统",
+      "evidence_ids": [
+        "EV-001",
+        "EV-005"
+      ]
+    },
+    {
+      "node": "工程风险分析：3D打印工艺精度对Schwarz-P周期结构的几何误差敏感、斜入射性能稳定性、宽温度范围下介质材料电磁参数漂移、大面积制造一致性",
+      "evidence_ids": [
+        "EV-005",
+        "EV-006"
+      ]
+    }
+  ],
+  "evidence_schema": [],
+  "reasoning_chain": [],
+  "expected_key_relations": [
+    "MECHANISM_EXPLAINS",
+    "FIELD_RELATED",
+    "DESIGN_CONSTRAINT",
+    "RISK_ANALYSIS"
+  ],
+  "gold_evidence": [
+    {
+      "evidence_id": "EV-001",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz (12–18 GHz), outperforming existing frequency-selective rasorber in both bandwidth and thickness.",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-002",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "limitation, we designed a bilayered 3D-printed metamaterial consisting of a top Schwarz-P-structured dielectric absorber and a bottom frequency-selective surface (FSS) acting as a reflective filter.",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-003",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "the metamaterial thickness to be reduced by half without compromising absorption performance. total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-004",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-005",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "(12–18 GHz), outperforming existing frequency-selective rasorber in both bandwidth and thickness. strong potential for applications in low-observable radomes and modern communication systems.",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-006",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "Correspondence: Jie Kong (kongjie@nwpu.edu.cn) Keywords: 3D printing | absorption-transmission integration | frequency-selective surface | impedance matching | metamaterial",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-007",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "Keywords: 3D printing | absorption-transmission integration | frequency-selective surface | impedance matching | metamaterial",
+      "chunk_type": "evidence_card"
+    },
+    {
+      "evidence_id": "EV-008",
+      "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "source_kind": "external_pdf",
+      "source": "Advanced Functional Materials",
+      "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+      "text": "Keywords: 3D printing | absorption-transmission integration | frequency-selective surface | impedance matching | metamaterial Achieving integrated absorption and transmission of electromagnetic waves (EMW) remains challenging due to the inherent",
+      "chunk_type": "evidence_card"
+    }
+  ],
+  "ground_truth": {
+    "answer": "设计方案：在总厚度不超过6 mm的约束下，采用3D打印双层超材料结构：顶层为Schwarz-P周期结构介质吸波体，底层为频率选择表面（FSS）反射滤波器。(1)功能分工：底层FSS对3.5–7 GHz频段呈透射特性，允许通信信号穿透；对12–18 GHz频段呈高反射特性，将该频段电磁波反射回顶层吸波体进行二次吸收，实现吸波与透波的频谱解耦。(2)阻抗匹配协同机制：顶层Schwarz-P结构通过其三维连续曲面几何形态实现渐变阻抗匹配，使12–18 GHz频段入射波在空气-介质界面的反射最小化；底层FSS的反射使吸波层等效电气厚度加倍，在物理厚度减半（总厚度仅6 mm）的条件下维持宽带吸波性能（吸波带宽6 GHz），同时透波带宽达3.5 GHz（3.5–7 GHz），两项指标均优于现有频率选择吸波体。(3)厚度减半机制：FSS将高频段电磁波反射回吸波层，形成往返传播路径，使吸波层的等效传播路径长度翻倍，从而在物理厚度减半的情况下保持相同的吸波效率，突破了传统四分之一波长厚度限制。(4)主要工程风险：①3D打印制造精度：Schwarz-P极小曲面的几何误差会导致局部阻抗失配，影响吸波带宽和吸收率；②斜入射稳定性：FSS的透射/反射频率随入射角变化，大角度入射时频率选择性能可能退化；③材料参数温漂：介质材料在宽温度范围内的复介电常数变化会使阻抗匹配条件偏移；④大面积制造一致性：3D打印大尺寸天线罩时，周期结构的均匀性难以保证，影响整体电磁性能。该方案适用于低可观测天线罩与现代通信系统的集成应用。",
+    "key_points": [
+      "顶层Schwarz-P介质吸波体与底层FSS反射滤波器的双层功能分工实现吸波-透波频谱解耦（EV-002）",
+      "底层FSS将12–18 GHz高频段反射回吸波层，通过阻抗匹配实现6 GHz吸波带宽，同时透射3.5–7 GHz低频段（带宽3.5 GHz）（EV-001，EV-004）",
+      "FSS反射机制使吸波层等效电气厚度加倍，实现物理厚度减半而吸波性能不降，总厚度仅6 mm（EV-003）",
+      "性能优于现有频率选择吸波体，具备低可观测天线罩与通信系统应用潜力（EV-005）",
+      "主要风险包括3D打印几何精度、斜入射性能退化、材料温漂及大面积制造一致性（EV-005，EV-006）"
+    ],
+    "acceptable_variants": []
+  },
+  "annotation_meta": {
+    "generated_by": "QAG/pipline/auto_generate_v3.py",
+    "model": "claude-sonnet-4-6",
+    "timestamp": "2026-05-27T20:09:26",
+    "source": "external",
+    "source_mode": "external_pdf_only",
+    "source_paper_uids": [
+      "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf"
+    ],
+    "source_file_names": [
+      "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf"
+    ],
+    "evidence_cards": [
+      {
+        "evidence_id": "EV-001",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz (12–18 GHz), outperforming existing frequency-selective rasorber in both bandwidth and thickness.",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-002",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "limitation, we designed a bilayered 3D-printed metamaterial consisting of a top Schwarz-P-structured dielectric absorber and a bottom frequency-selective surface (FSS) acting as a reflective filter.",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-003",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "the metamaterial thickness to be reduced by half without compromising absorption performance. total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-004",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "total thickness of only 6 mm, achieves a transmission bandwidth of 3.5 GHz (3.5–7 GHz) and an absorption bandwidth of 6 GHz",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-005",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "(12–18 GHz), outperforming existing frequency-selective rasorber in both bandwidth and thickness. strong potential for applications in low-observable radomes and modern communication systems.",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-006",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "Correspondence: Jie Kong (kongjie@nwpu.edu.cn) Keywords: 3D printing | absorption-transmission integration | frequency-selective surface | impedance matching | metamaterial",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-007",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "Keywords: 3D printing | absorption-transmission integration | frequency-selective surface | impedance matching | metamaterial",
+        "chunk_type": "evidence_card"
+      },
+      {
+        "evidence_id": "EV-008",
+        "source_uid": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "source_kind": "external_pdf",
+        "source": "Advanced Functional Materials",
+        "source_file": "Adv Funct Materials - 2026 - Sun - Integrated Electromagnetic Wave Absorption‐Transmission via 3D‐Printed Bilayered.pdf",
+        "text": "Keywords: 3D printing | absorption-transmission integration | frequency-selective surface | impedance matching | metamaterial Achieving integrated absorption and transmission of electromagnetic waves (EMW) remains challenging due to the inherent",
+        "chunk_type": "evidence_card"
+      }
+    ],
+    "annotation_notes": "Generated by standalone QAG pipeline with evidence-card grounding."
+  }
+}
